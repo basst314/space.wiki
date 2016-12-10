@@ -5,7 +5,6 @@ Building
 
 Running
 - gradlew space-server:run
-- gradlew space-client:run
 
 Create Eclipse files
 - gradlew eclipse
