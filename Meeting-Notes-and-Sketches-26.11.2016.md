@@ -9,7 +9,7 @@
 - persistent games (save/load)
 - open architecture 
 - world editor to create own worlds
-- Question: what the goal of the game? Points? Winning condition?
+- Question: what is the goal of the game? Points? What are the winning condition if any?
 - highscore?
 - tutorial?
 
