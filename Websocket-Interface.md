@@ -1,9 +1,9 @@
 # URL of the websocket interface
 The space game provides a websocket server interface for plying the game with any client-implementation.
 
-The websocket server listens on the following URL:
+The websocket server listens on the following URL on port 8080:
 
-    [url for the stage]/space 
+    [url for the stage]:8080/space 
 
 At the moment any client can connect to the server without authentication or authorization.
 
