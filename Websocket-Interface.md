@@ -13,7 +13,7 @@ To interact with the game, the server accepts Json object in the following forma
 
     {"worldId":0,"playerId":0,"worldEventType":"START"}
 
-- worldId: id of the world you want tointeract with   
+- worldId: id of the world you want to interact with   
 - playerId: id of the player you want to interact with
 - worldEventType: the requested type of interaction
 
