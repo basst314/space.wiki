@@ -9,7 +9,7 @@ At the moment any client can connect to the server without authentication or aut
 
 # World Events
 
-To interact with the game, the server accepts Json object in the following format:
+To interact with the game, the server accepts Json objects in the following format:
 
     {"worldId":0,"playerId":0,"worldEventType":"START"}
 
