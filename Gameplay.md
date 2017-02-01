@@ -7,9 +7,12 @@
 <a name="controls"/>
 ### Controls
 You control the game by pressing the space-bar:
-single-space
-double-space
-tripple-space
+
+|key|action|
+|---|---|
+|single-space|interact|
+|double-space|turn around|
+|tripple-space||
 
 <a name="hero"/>
 ### Hero
