@@ -1,7 +1,17 @@
 ## Table of contents
-[Headers](#test)
+[Controls](#controls)
+[Hero](#hero)
+[Items](#items)
 
+<a name="controls"/>
+### Controls
+You control the game by pressing the space-bar:
+single-space
+double-space
+tripple-space
 
-### lorem ipsum
-test
-<a name="test"/>
+<a name="hero"/>
+### Hero
+
+<a name="items"/>
+### Items
