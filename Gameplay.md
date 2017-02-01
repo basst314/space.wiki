@@ -16,6 +16,7 @@ You control the game by pressing the space-bar:
 
 <a name="hero"/>
 ### Hero
+|||
 |---|---|
 |H|This is the icon of your hero.|
 
