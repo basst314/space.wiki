@@ -12,6 +12,8 @@ tripple-space
 
 <a name="hero"/>
 ### Hero
+|---|------------------|
+|H  |This is your hero.|
 
 <a name="items"/>
 ### Items
