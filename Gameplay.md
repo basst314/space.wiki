@@ -1,7 +1,7 @@
 ## Table of contents
-[Controls](#controls)
-[Hero](#hero)
-[Items](#items)
+1. [Controls](#controls)
+2. [Hero](#hero)
+3. [Items](#items)
 
 <a name="controls"/>
 ### Controls
