@@ -6,7 +6,7 @@
 
 <a name="controls"/>
 ### Controls
-You control the game by pressing the space-bar:
+Game controls:
 
 |key|action|
 |---|---|
