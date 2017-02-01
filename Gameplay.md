@@ -8,30 +8,30 @@
 ### Controls
 Game controls:
 
-|key|action|
+|Key|Action|
 |---|---|
 |single-space|interact|
 |double-space|turn around|
 |tripple-space||
-|I|inventory|
-|M|map|
+|I|Inventory|
+|M|Map|
 
 <a name="hero"/>
 ### Hero
 |||
 |---|---|
-|H|This is the icon of your hero.|
+|H|This is the icon of your hero|
 
 
 <a name="items"/>
 ### Items
-|icon|description|space|
+|Icon|Description|Space|
 |---|---|---|
-|/|sword|collect|
+|/|Sword|collect|
 
 
 <a name="monsters"/>
 ### Monsters
-|icon|description|space|
+|Icon|Description|Space|
 |---|---|---|
-|M|monster|hit the monster|
+|M|Monster|hit the monster|
