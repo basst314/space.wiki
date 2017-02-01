@@ -13,6 +13,8 @@ You control the game by pressing the space-bar:
 |single-space|interact|
 |double-space|turn around|
 |tripple-space||
+|I|inventory|
+|M|map|
 
 <a name="hero"/>
 ### Hero
