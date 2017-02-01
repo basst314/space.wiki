@@ -24,11 +24,11 @@ You control the game by pressing the space-bar:
 ### Items
 |icon|description|space|
 |---|---|---|
-|/|your sword|collect|
+|/|sword|collect|
 
 
 <a name="monsters"/>
 ### Monsters
 |icon|description|space|
 |---|---|---|
-|M|a monster|hit the monster|
+|M|monster|hit the monster|
