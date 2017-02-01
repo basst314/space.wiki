@@ -16,20 +16,19 @@ You control the game by pressing the space-bar:
 
 <a name="hero"/>
 ### Hero
-|||
 |---|---|
 |H|This is the icon of your hero.|
 
 
 <a name="items"/>
 ### Items
-|||
-|---|---|
-|/|Your sword.|
+|icon|description|space|
+|---|---|---|
+|/|your sword|collect|
 
 
 <a name="monsters"/>
 ### Monsters
-|||
-|---|---|
-|M|A monster.|
+|icon|description|space|
+|---|---|---|
+|M|a monster|hit the monster|
