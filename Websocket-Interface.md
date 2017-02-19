@@ -27,6 +27,8 @@ The following worldEvents are supported:
 - DOUBLE_SPACE: Changes the direction of the hero movement
 - TRIPPLE_SPACE: Changes the active inventory item
 
+# World Response
 
+When a world has been started by a start-event for a player, the player's websocket connection will receive a world update every second. The world update includes the updated world-string with the location of the player. 
 
 
