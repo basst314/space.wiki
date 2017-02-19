@@ -23,7 +23,6 @@ The following worldEvents are supported:
 
 - START : Starts a game
 - STOP : Ends the game
-- STEP: advances the game world by one time step
 - SPACE : Hero interacts with environment
 - DOUBLE_SPACE: Changes the direction of the hero movement
 - TRIPPLE_SPACE: Changes the active inventory item
