@@ -12,7 +12,7 @@ Game controls:
 |---|---|
 |single-space|interact|
 |double-space|turn around|
-|tripple-space||
+|tripple-space|switch active item|
 |I|Inventory|
 |M|Map|
 
@@ -28,6 +28,9 @@ Game controls:
 |Icon|Description|Space|
 |---|---|---|
 |/|Sword|collect|
+|D|Door|use door|
+|P|Princess|collect|
+|R|Rock| - |
 
 
 <a name="monsters"/>
